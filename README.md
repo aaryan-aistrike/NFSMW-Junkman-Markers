@@ -65,6 +65,9 @@ The game rejects a save whose MD5 doesn't match, so recompute it after every edi
 1. In a hex editor, write `00 TT 00 00 00 00 00 00 00 01 00 00` into each slot between `0x5738` and `0x5A2B`.
 2. Run `python tools/fix_checksum.py <save>`.
 
+## Which car to spend markers on
+See [CAR_ANALYSIS.md](CAR_ANALYSIS.md) for every car's hidden stats, the per-car upgrade profiles, and which cars have unfair advantages.
+
 ## Tools
 - `tools/refill_markers.py`: fills every slot with Junkman markers and fixes the checksum. Run it with `--types 2,4,5` to use only certain types.
 - `tools/fix_checksum.py`: recomputes the save's MD5. Run it with `--check` to only verify.
